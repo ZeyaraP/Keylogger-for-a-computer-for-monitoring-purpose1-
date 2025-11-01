@@ -1,0 +1,1 @@
+An authorized Python keylogger for controlled, internal monitoring that records only keyboard keystrokes
